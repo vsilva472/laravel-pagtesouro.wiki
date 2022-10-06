@@ -4,6 +4,7 @@
 * [Instalação](https://github.com/vsilva472/laravel-pagtesouro/wiki/Instala%C3%A7%C3%A3o)
 * [Criando um pagamento](https://github.com/vsilva472/laravel-pagtesouro/wiki/Criando-um-pagamento)
 * [Consultando um Pagamento](https://github.com/vsilva472/laravel-pagtesouro/wiki/Consultando-um-Pagamento)
+* [Validando Requests](https://github.com/vsilva472/laravel-pagtesouro/wiki/Validando-uma-Request-de-Pagamento)
 
 ## Configuração
 * [Configuração Básica](https://github.com/vsilva472/laravel-pagtesouro/wiki/Configura%C3%A7%C3%A3o-B%C3%A1sica)
