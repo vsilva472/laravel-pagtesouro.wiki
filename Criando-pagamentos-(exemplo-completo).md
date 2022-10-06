@@ -47,7 +47,7 @@ Veja como conseguir o token de na [respectiva seção](https://github.com/vsilva
 </body>
 </html>
 ```
-6. Criar uma request a partir a request base do pacote para  validação dos campos em `app/Http/Requests/PagamentosRequest.php`
+6. Criar uma request a partir a request base do pacote para  validação dos campos em `app/Http/Requests/PagamentoRequest.php`
 ```php
 <?php
 
@@ -55,7 +55,7 @@ namespace App\Http\Requests;
 
 use Vsilva472\PagTesouro\Http\Requests\PagTesouroPaymentRequest;
 
-class PagamentosRequest extends PagTesouroPaymentRequest
+class PagamentoRequest extends PagTesouroPaymentRequest
 {
     public function rules()
     {
