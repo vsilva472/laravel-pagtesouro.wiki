@@ -71,4 +71,12 @@ class EventServiceProvider extends ServiceProvider
 //(...)
 }
 ```
-5. Feito! Veja como simular uma [notificação em localhost](https://github.com/vsilva472/laravel-pagtesouro/wiki/Simular-uma-notifica%C3%A7%C3%A3o)
+5. Desativar a verificação do CSRF Token na rota de notificação no arquivo `app\Http\Middleware\VerifyCsrfToken.php`
+```php
+//(...)
+    protected $except = [
+        'pagtesouro/webhook',
+    ];
+```
+
+6. Feito! Veja como simular uma [notificação em localhost](https://github.com/vsilva472/laravel-pagtesouro/wiki/Simular-uma-notifica%C3%A7%C3%A3o)
