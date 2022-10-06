@@ -11,3 +11,4 @@
 * [URLs da API](https://github.com/vsilva472/laravel-pagtesouro/wiki/URLs-da-API)
 * [Binds](https://github.com/vsilva472/laravel-pagtesouro/wiki/Binds)
 * [Eventos e Listeners](https://github.com/vsilva472/laravel-pagtesouro/wiki/Eventos-e-Listeners)
+* [Outras Configurações](https://github.com/vsilva472/laravel-pagtesouro/wiki/Demais-configura%C3%A7%C3%B5es)
