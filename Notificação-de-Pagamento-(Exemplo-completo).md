@@ -56,11 +56,8 @@ class AtualizarPagamento
 ```
 4. Edite o arquivo `app\Providers\EventServiceProvider.php`
 ```php
-    /**
-     * The event listener mappings for the application.
-     *
-     * @var array
-     */
+use App\Listeners\AtualizarPagamento;
+//(...)
     protected $listen = [
         //(...)
         PaymentStatusChanged::class => [
