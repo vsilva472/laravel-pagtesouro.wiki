@@ -13,6 +13,6 @@
 * [Eventos e Listeners](https://github.com/vsilva472/laravel-pagtesouro/wiki/Eventos-e-Listeners)
 * [Outras Configurações](https://github.com/vsilva472/laravel-pagtesouro/wiki/Demais-configura%C3%A7%C3%B5es)
 
-## Exemplo Completo
+## Tutoriais
 * [Criando Pagamento](https://github.com/vsilva472/laravel-pagtesouro/wiki/Criando-pagamentos-(exemplo-completo))
-* [Retorno Automático](#)
+* [Retorno Automático](https://github.com/vsilva472/laravel-pagtesouro/wiki/Notifica%C3%A7%C3%A3o-de-Pagamento-(Exemplo-completo))
