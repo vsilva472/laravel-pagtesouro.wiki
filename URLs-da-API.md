@@ -17,4 +17,4 @@ Por padrão essas duas configs já vem apontando para API de homologação do Pa
 
 **Nota1:**  Repare no token `%s` no final da url de status. Este token é necessário pois o pacote irá substituí-lo com o id de pagamento a ser consultado.
 
-**Nota2:** A configuração `notification` refere-se a url do sua aplicação que a API do PagTesouro irá consumir para enviar notificações de status de pagamentos. Você pode obter mais informações a seção [Notificações de Pagamento](#).
+**Nota2:** A configuração `notification` refere-se a url do sua aplicação que a API do PagTesouro irá consumir para enviar notificações de status de pagamentos. Você pode obter mais informações a seção [Notificações de Pagamento](https://github.com/vsilva472/laravel-pagtesouro/wiki/Notifica%C3%A7%C3%A3o-de-Pagamento-(Exemplo-completo)).
