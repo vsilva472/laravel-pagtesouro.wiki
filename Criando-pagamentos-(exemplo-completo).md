@@ -131,7 +131,7 @@ class PagamentoController extends Controller
      */
     public function pagamento()
     {
-        return view('pagtesouro.pagamento');
+        return view('pagamento');
     }
 }
 
