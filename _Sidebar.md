@@ -10,4 +10,4 @@
 * [Token de Acesso](https://github.com/vsilva472/laravel-pagtesouro/wiki/Token-de-Acesso)
 * [URLs da API](https://github.com/vsilva472/laravel-pagtesouro/wiki/URLs-da-API)
 * [Binds](https://github.com/vsilva472/laravel-pagtesouro/wiki/Binds)
-
+* [Eventos e Listeners](https://github.com/vsilva472/laravel-pagtesouro/wiki/Eventos-e-Listeners)
