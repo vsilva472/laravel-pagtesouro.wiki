@@ -70,4 +70,4 @@ class EventServiceProvider extends ServiceProvider
 //(...)
 }
 ```
-5. Feito!
+5. Feito! Veja como simular uma [notificação em localhost](https://github.com/vsilva472/laravel-pagtesouro/wiki/Simular-uma-notifica%C3%A7%C3%A3o)
