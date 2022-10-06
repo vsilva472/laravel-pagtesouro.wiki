@@ -1,4 +1,4 @@
-# Integração fácil de seus sistema com o PagTesouro
+# Integração Fácil do Laravel com PagTesouro
 
 Este pacote provê um conjunto de classes para facilitar a integração de seu sistema em Laravel com a API de pagamentos do PagTesouro.
 
