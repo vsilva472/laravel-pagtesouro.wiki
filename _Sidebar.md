@@ -17,3 +17,4 @@
 ## Tutoriais
 * [Criando Pagamento](https://github.com/vsilva472/laravel-pagtesouro/wiki/Criando-pagamentos-(exemplo-completo))
 * [Retorno Automático](https://github.com/vsilva472/laravel-pagtesouro/wiki/Notifica%C3%A7%C3%A3o-de-Pagamento-(Exemplo-completo))
+* [Notificações em localhost](https://github.com/vsilva472/laravel-pagtesouro/wiki/Simular-uma-notifica%C3%A7%C3%A3o)
