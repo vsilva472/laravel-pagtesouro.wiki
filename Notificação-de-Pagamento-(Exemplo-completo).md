@@ -57,6 +57,7 @@ class AtualizarPagamento
 4. Edite o arquivo `app\Providers\EventServiceProvider.php`
 ```php
 use App\Listeners\AtualizarPagamento;
+use Vsilva472\PagTesouro\Events\PaymentStatusChanged;
 
 class EventServiceProvider extends ServiceProvider
 {
