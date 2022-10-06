@@ -18,7 +18,7 @@ composer require vsilva472/laravel-pagtesouro
 Abra o arquivo config/app.php navegue até a seção providers e insira no final:
 
 ```php
-Vsilva472\PagTesouro\Providers\PagTesouroServiceProvider.php
+Vsilva472\PagTesouro\Providers\PagTesouroServiceProvider::class,
 ```
 
 4. Adicionar a(s) variável(s) necessária(s) no arquivo `.env`
