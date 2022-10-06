@@ -24,4 +24,4 @@ Seguindo a premissa de flexibilidade, você pode customizar os eventos que desej
 
 **IMPORTANTE** Nenhum evento será acionado caso você desative a funcionalidade de notificação deixando a env `PAGTESOURO_URL_NOTIFICACAO` vazia
 
-Veja como configurar o [Retorno Automático](#) em sua respectiva seção.
+Veja como configurar o [Retorno Automático](https://github.com/vsilva472/laravel-pagtesouro/wiki/Notifica%C3%A7%C3%A3o-de-Pagamento-(Exemplo-completo)) em sua respectiva seção.
