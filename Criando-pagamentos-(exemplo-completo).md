@@ -104,7 +104,9 @@ class PagamentoController extends Controller
             $resposta = PagTesouro::createPaymentIntent($request->validated());
             $pagamento  = json_decode($resposta, true);             
             $url      = PagTesouro::formatUrl($pagamento['proximaUrl']);
-            
+            // fazer algo com $pagamento para fins de demonstração estamos apenas logando
+            \Log::info($pagamento); // pra gente ver o retorno em storage/logs/laravel.log
+
             $request->session()->flash('pagtesouro_url', $url);
             return redirect()->route('pagtesouro.pagamento');
         }
