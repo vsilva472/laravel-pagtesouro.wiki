@@ -259,7 +259,7 @@ use Illuminate\Support\Facades\Route;
 | contains the "web" middleware group. Now create something great!
 |
 */
-Route::get('/', function () { return view('pagtesouro.index'); });
+Route::get('/', function () { return view('index'); });
 Route::post('pagtesouro', [PagamentoController::class, 'pagar'])->name('pagtesouro.pagar');
 Route::get('pagtesouro/pagamento', [PagamentoController::class, 'pagamento'])->name('pagtesouro.pagamento');
 ```
