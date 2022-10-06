@@ -8,5 +8,6 @@
 ## Configuração
 * [Configuração Básica](https://github.com/vsilva472/laravel-pagtesouro/wiki/Configura%C3%A7%C3%A3o-B%C3%A1sica)
 * [Token de Acesso](https://github.com/vsilva472/laravel-pagtesouro/wiki/Token-de-Acesso)
-* [URLs da API](https://github.com/vsilva472/laravel-pagtesouro/wiki/URLs-da-API);
+* [URLs da API](https://github.com/vsilva472/laravel-pagtesouro/wiki/URLs-da-API)
+* [Binds](https://github.com/vsilva472/laravel-pagtesouro/wiki/Binds)
 
