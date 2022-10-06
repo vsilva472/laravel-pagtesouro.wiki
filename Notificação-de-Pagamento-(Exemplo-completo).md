@@ -57,6 +57,9 @@ class AtualizarPagamento
 4. Edite o arquivo `app\Providers\EventServiceProvider.php`
 ```php
 use App\Listeners\AtualizarPagamento;
+
+class EventServiceProvider extends ServiceProvider
+{
 //(...)
     protected $listen = [
         //(...)
@@ -64,5 +67,7 @@ use App\Listeners\AtualizarPagamento;
             AtualizarPagamento::class
         ]
     ];
+//(...)
+}
 ```
 5. Feito!
