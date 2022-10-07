@@ -1,6 +1,6 @@
 Este exemplo parte do princípio que você já visitou a seção [Criando pagamentos exemplo completo](https://github.com/vsilva472/laravel-pagtesouro/wiki/Criando-pagamentos-(exemplo-completo)) e já está com o Laravel e o pacote devidamente configurados.
 
-Este pacote já implementa todo fluxo de recebimento e validação e tratamento dos dados recebidos através de [Eventos e Listeners](https://github.com/vsilva472/laravel-pagtesouro/wiki/Eventos-e-Listeners).
+Este pacote já implementa todo fluxo de recebimento, validação e tratamento dos dados recebidos através de [Eventos e Listeners](https://github.com/vsilva472/laravel-pagtesouro/wiki/Eventos-e-Listeners).
 Se você rodar o comando `php artisan route:list` verá que existe um rota `pagtesouro/webhook`
 ![image](https://user-images.githubusercontent.com/4265802/194366843-97b49827-44c8-4920-8271-76808e083692.png)
 
@@ -10,7 +10,7 @@ Se você rodar o comando `php artisan route:list` verá que existe um rota `pagt
 ```
 PAGTESOURO_URL_NOTIFICACAO=http://<dominio>/pagtesouro/webhook
 ```
-Domínio deve ter um dos sufixos da lista, mas não se preocupe ao final veremos como simular o webhook em ação em localhost
+`<dominio>` deve ter um dos sufixos da tabela abaixo. 
 |Sufixo|Descrição|
 |---|---|
 |.gov.br| (Instituições do Governo Federal)|
