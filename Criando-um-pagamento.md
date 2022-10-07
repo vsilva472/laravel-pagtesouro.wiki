@@ -54,7 +54,7 @@ Para se criar uma intenção de pagamento deve-se enviar pelo menos os seguintes
 |urlRetorno|URL do sistema cliente para onde o usuário será redirecionado ao selecionar a opção Concluir na tela de confirmação de pagamento do PagTesouro. Esta URL é obrigatória apenas quando for utilizado o parâmetro "modoNavegacao": "1".|
 |modoNavegacao|Ao confirmar um pagamento na tela do PagTesouro após ter escolhido a forma de pagamento e o Prestador de Serviços de Pagamento (PSP), este parâmetro define se a página do PSP escolhido será aberta na aba atual ou numa nova aba do navegador.|
 
-**Valores possíveis do parâmetro `urlRetorno`**:
+**Valores possíveis do parâmetro `modoNavegacao`**:
 
 1 – Abrir a página do PSP na mesma aba do sistema cliente (valor padrão, caso o parâmetro não seja enviado).
 
