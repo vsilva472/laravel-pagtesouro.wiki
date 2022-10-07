@@ -212,7 +212,7 @@ class PagamentoController extends Controller
 ```
 `pagamento.blade.php`
 ```php
-@extends('pagtesouro.layout')
+@extends('layout')
 
 @section('css')
 <style>
