@@ -92,7 +92,6 @@ php artisan make:controller PagamentoController
 namespace App\Http\Controllers;
 
 use App\Http\Requests\PagamentoRequest;
-use Illuminate\Http\Client\RequestException;
 use Vsilva472\PagTesouro\Facades\PagTesouro;
 
 class PagamentoController extends Controller
@@ -111,16 +110,16 @@ class PagamentoController extends Controller
             return redirect()->route('pagtesouro.pagamento');
         }
 
-        catch (RequestException $e) 
-        { 
-            // Deu erro na requisicao para o pagtesouro fazer algo com exceprion
-            report($e);
-            return back()->with('error', $e->getMessage());
-        }
-
+        /**
+         * Ocoreu algum erro
+         * Se você desejar ser mais específico no tratamento de erros
+         * o cliente http usa GuzzleHttp como base e este dispara
+         * diversas exception para cada erro que ocorrer na request
+         * 
+         * @see https://docs.guzzlephp.org/en/6.5/quickstart.html#exceptions
+         */
         catch (\Exception $e) 
         { 
-            // Erro na aplicacao fazer algo com exception
             report($e);
             return back()->with('error', $e->getMessage());
         }
@@ -134,6 +133,7 @@ class PagamentoController extends Controller
         return view('pagamento');
     }
 }
+
 
 ```
 
