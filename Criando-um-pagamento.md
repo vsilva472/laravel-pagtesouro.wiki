@@ -19,7 +19,7 @@ class MeuController extends Controller {
 }
 ```
 
-Se você prevere a utilização via facade utilize a facade `PagTesouro`:
+Se preferir utilize a facade `PagTesouro`:
 
 ```php
 <?php
