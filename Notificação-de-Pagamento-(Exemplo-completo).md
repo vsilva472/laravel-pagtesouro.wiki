@@ -23,7 +23,7 @@ PAGTESOURO_URL_NOTIFICACAO=http://<dominio>/pagtesouro/webhook
 |.edu.br ou .br| (Instituições de Ensino Públicas Federais)|
 
 
-2. Crie um listener para o evento [Vsilva472\PagTesouro\Events\PaymentStatusChanged::class](#)
+2. Crie um listener para o evento [Vsilva472\PagTesouro\Events\PaymentStatusChanged::class](https://github.com/vsilva472/laravel-pagtesouro/blob/main/src/Events/PaymentStatusChanged.php)
 ```
 php artisan make:listener AtualizarPagamento
 ```
