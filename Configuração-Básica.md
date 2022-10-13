@@ -15,5 +15,6 @@ artisan vendor:publish --tag=pagtesouro
 |PAGTESOURO_THEME|Tema da tela de pagamentos (dark ou light)|
 |PAGTESOURO_NAVIGATION_MODE|Ao confirmar um pagamento na tela do PagTesouro após ter escolhido a forma de pagamento e o Prestador de Serviços de Pagamento (PSP), este parâmetro define se a página do PSP escolhido será aberta na aba atual ou numa nova aba do navegador.|
 |PAGTESOURO_RETURN_URL|URL do sistema cliente para onde o usuário será redirecionado ao selecionar a opção Concluir na tela de confirmação de pagamento do PagTesouro|
+|PAGTESOURO_ADD_FINISH_BUTTON| Flag booleana que indica se um botão "Fechar/Concluir" deve ser inserido na janela de pagamentos. |
 
 > Todas as envs da tabela acima serão detalhada nas outras páginas desta seção da wiki.
