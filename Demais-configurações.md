@@ -38,18 +38,14 @@ O intuito desse botão é notificar seu sistema para que ele assuma o controle e
 Para tanto, o sistema cliente precisa receber antes a notificação para então agir, conforme mostrado no exemplo abaixo com uma modal do [Bootstrap](https://getbootstrap.com/) com id="myModal" e uso do [jQuery](https://jquery.com/).
 
 ```js
+<script src="{{ asset('vendor/pagtesouro/js/pagtesouro.js') }}"></script>
 <script>
-    window.addEventListener("message", receiveMessage, false);
-
-    function receiveMessage(event) {
-        // Só confiar em eventos oriundos do PagTesouro.
-        if (event.origin !== "https://valpagtesouro.tesouro.gov.br")
-            return;
-
-        // Evento disparado pelos botões Fechar/Concluir.
-        if (event.data === "EPAG_FIM")
+    const PgTesouroIframe = new PagTesouroIframe();
+    
+    PgTesouroIframe
+        .render('#pagtesouro', function () {
             $("#myModal").modal("hide");
-    }
+        });
 </script>
 ```
 
