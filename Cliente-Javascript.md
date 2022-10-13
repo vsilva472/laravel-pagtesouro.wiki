@@ -18,7 +18,21 @@ Exemplo de utilização:
 
 ### Modal
 
-Se você está fazendo uso do recurso do botão "Fechar/Concliur", deve-se passar um segundo parâmetro o método `render` que é um callback.
+Se você está fazendo uso do recurso do botão "Fechar/Concluir", deve-se passar um segundo parâmetro o método `render` que é um callback.
+
+```js
+<script src="{{ asset('vendor/pagtesouro/js/pagtesouro.js') }}"></script>
+<script>
+    const PgTesouroIframe = new PagTesouroIframe();
+    
+    PgTesouroIframe
+        .render('#pagtesouro', function () {
+            // botao fechar clicado.. fazer algo (fechar modal por exemplo)
+        });
+</script>
+```
+
+**IMPORTANTE**: Quando trabalhando localmente com o recurso do botão "Fechar/Concluir" deve-se chamar o método `inSandbox()` antes do método `render()` para dizer ao cliente JS para aceitar somente os eventos vindos da API do PagTesouro de homologação. Em produção não é necessário a chamada deste método.
 
 ```js
 <script src="{{ asset('vendor/pagtesouro/js/pagtesouro.js') }}"></script>
@@ -32,5 +46,6 @@ Se você está fazendo uso do recurso do botão "Fechar/Concliur", deve-se passa
         });
 </script>
 ```
+
 
 
