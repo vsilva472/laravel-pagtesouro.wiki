@@ -16,6 +16,8 @@ Exemplo de utilização:
 </script>
 ```
 
+O primeiro argumento do método `render()` deve ser o seletor HTML válido do elemento que você deseja inserir a tela de pagamentos. Ex: Para uma div com ID xpto deve-se passar chamar `render('#xpto')`
+
 ### Modal
 
 Se você está fazendo uso do recurso do botão "Fechar/Concluir", deve-se passar um segundo parâmetro o método `render` que é um callback.
