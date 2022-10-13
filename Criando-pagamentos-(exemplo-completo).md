@@ -38,8 +38,6 @@ Veja como conseguir o token de na [respectiva seção](https://github.com/vsilva
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
     <title>PagTesouro Exemplo</title>
-
-    @yield('css')
 </head>
 <body>
     @yield('content')
@@ -212,33 +210,27 @@ class PagamentoController extends Controller
 ```
 `pagamento.blade.php`
 ```php
-@extends('layout')
-
-@section('css')
-<style>
-    .iframe-epag {
-        margin: 0;
-        padding: 0;
-        border: 0;
-        width: 1px;
-        min-width: 100%;
-    }
-</style>
-@stop
+@extends('pagtesouro.layout')
 
 @section('content')
 <div class="container">
     <div class="row">
         <div class="col-lg-12 pt-5">
-            <iframe class="iframe-epag" src="{{ session('pagtesouro_url') }}" scrolling="no"></iframe>
+            <div id="pagtesouro" data-payment-url="{{ session('pagtesouro_url') }}"></div>
         </div>
     </div>
 </div>
 @stop
 
 @section('js')
-<script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.6.6/iframeResizer.min.js"></script>
-<script>iFrameResize({ heightCalculationMethod: "documentElementOffset" }, ".iframe-epag");</script>
+<script src="{{ asset('vendor/pagtesouro/js/pagtesouro.js') }}"></script>
+<script>
+    const PgTesouroIframe = new PagTesouroIframe();
+    
+    PgTesouroIframe
+        .inSandbox()
+        .render('#pagtesouro');
+</script>
 @stop
 ```
 
