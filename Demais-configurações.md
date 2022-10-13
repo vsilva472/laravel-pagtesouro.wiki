@@ -49,3 +49,5 @@ Para tanto, o sistema cliente precisa receber antes a notificação para então 
 </script>
 ```
 
+Veja a documentação completa do [Cliente Javascript](https://github.com/vsilva472/laravel-pagtesouro/blob/main/resources/assets/js/pagtesouro.js) na [respectiva seção](https://github.com/vsilva472/laravel-pagtesouro/wiki/Cliente-Javascript)
+
