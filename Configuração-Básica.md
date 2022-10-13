@@ -4,8 +4,6 @@ Em ordem para alterar as configurações do pacote, o arquivo de configuração 
 artisan vendor:publish --tag=pagtesouro
 ```
 
-> A publicação do arquivo de configuração é apenas necessário caso você precise sobrescrever alguma classe de servico ou evento. As demais configurações se dão exclusivamente via variáveis de ambiente.
-
 ### Veja a lista de variáveis de ambiente que o pacote utiliza
 
 |Variável|Descrição|
