@@ -28,7 +28,12 @@ PAGTESOURO_TOKEN=<TOKEN BEARER AQUI>
 ```
 Veja como conseguir o token de na [respectiva seção](https://github.com/vsilva472/laravel-pagtesouro/wiki/Token-de-Acesso)
 
-5. Criar um arquivo de template básico em `/resources/views/layout.blade.php` com o seguinte conteúdo:
+5. Publicar os assets do pacote
+```php
+php artisan vendor:publish --tag=pagtesouro
+```
+
+6. Criar um arquivo de template básico em `/resources/views/layout.blade.php` com o seguinte conteúdo:
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -45,7 +50,7 @@ Veja como conseguir o token de na [respectiva seção](https://github.com/vsilva
 </body>
 </html>
 ```
-6. Criar uma request a partir a request base do pacote para  validação dos campos em `app/Http/Requests/PagamentoRequest.php`
+7. Criar uma request a partir a request base do pacote para  validação dos campos em `app/Http/Requests/PagamentoRequest.php`
 ```php
 <?php
 
@@ -80,7 +85,7 @@ class PagamentoRequest extends PagTesouroPaymentRequest
 ```
 
 
-7. Criar um controller para manipular os pagamentos
+8. Criar um controller para manipular os pagamentos
 ```php
 php artisan make:controller PagamentoController
 ```
@@ -135,7 +140,7 @@ class PagamentoController extends Controller
 
 ```
 
-8. Criar view em com form para realizar o pagamento em `resources/views/index.blade.php` e `resources/views/pagamento.blade.php` substituindo `<VALOR AQUI>` pelo seu respectivo valor
+9. Criar view em com form para realizar o pagamento em `resources/views/index.blade.php` e `resources/views/pagamento.blade.php` substituindo `<VALOR AQUI>` pelo seu respectivo valor
 `index.blade.php`
 ```php
 @extends('layout')
@@ -234,7 +239,7 @@ class PagamentoController extends Controller
 @stop
 ```
 
-9. Criar a rota com controle no arquivo `routes/web.php`
+10. Criar a rota com controle no arquivo `routes/web.php`
 ```php
 <?php
 
@@ -256,7 +261,7 @@ Route::post('pagtesouro', [PagamentoController::class, 'pagar'])->name('pagtesou
 Route::get('pagtesouro/pagamento', [PagamentoController::class, 'pagamento'])->name('pagtesouro.pagamento');
 ```
 
-10. Feito!! Levante o sistema com `php artisan serve` e acesse a url [http://localhost:8000](http://localhost:8000)
+11. Feito!! Levante o sistema com `php artisan serve` e acesse a url [http://localhost:8000](http://localhost:8000)
 
 
 
