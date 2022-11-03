@@ -1,4 +1,4 @@
-Este pacote já possui o `Form Request` [Vsilva472\PagTesouro\Http\Requests\PagTesouroPaymentRequest](#) com as validações dos campos obrigatórios exigidos pelos PagTesouro.
+Este pacote já possui o `Form Request` [Vsilva472\PagTesouro\Http\Requests\PagTesouroPaymentRequest](https://github.com/vsilva472/laravel-pagtesouro/blob/main/src/Http/Requests/PagTesouroPaymentRequest.php) com as validações dos campos obrigatórios exigidos pelos PagTesouro.
 
 Veja no item 6 do tutorial [Criando um pagamento](https://github.com/vsilva472/laravel-pagtesouro/wiki/Criando-pagamentos-(exemplo-completo)) como alterar esse Form Request para editar/adicionar outras validações.
 ```php
