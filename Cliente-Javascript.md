@@ -1,4 +1,4 @@
-Para facilitar a implementação do PagTesouro (que possui várias dependências de CSS e JS) o pacote disponibiliza um serviço sem Javascript para este fim.
+Para facilitar a implementação do PagTesouro (que possui várias dependências de CSS e JS) o pacote disponibiliza um serviço em Javascript para este fim.
 
 Utilize o comando a seguir para publicar o arquivo na pasta `public/vendor/pagtesouro/js/pagtesouro.js`:
 
