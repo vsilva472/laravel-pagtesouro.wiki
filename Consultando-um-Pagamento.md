@@ -1,4 +1,4 @@
-Para consultar um pagamento na API do PagTesouro, você precisa do ID (fornecido quando você cria um pagamento). Assim como criar, para consultar um pagamento pode-se utilizar a sintaxe de serviço ou de facade. 
+Para consultar um pagamento na API do PagTesouro, você precisa do ID (fornecido pela API do PagTesouro quando você cria um pagamento). Assim como criar, para consultar um pagamento pode-se utilizar a sintaxe de serviço ou de facade. 
 
 O método a ser chamado é `checkPaymentStatus` para ambas as sintaxes.
 
