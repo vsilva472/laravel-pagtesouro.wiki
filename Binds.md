@@ -13,7 +13,7 @@ A forma que o pacote implementa os serviços de acesso a API do PagTesouro e é 
 - `pagtesouro` Refere-se ao bind da Facade PagTesouro (não deve ser alterado)
 - [Vsilva472\PagTesouro\Contracts\Payment::class](https://github.com/vsilva472/laravel-pagtesouro/blob/main/src/Contracts/Payment.php) É o contrato (interface) que o serviço de criação pagamento implementa.
 - [Vsilva472\PagTesouro\Contracts\Status::class](https://github.com/vsilva472/laravel-pagtesouro/blob/main/src/Contracts/Status.php) É o contrato (interface) que o serviço de consulta de status de pagamento implementa.
-- `http_client` É o cliente Http que o pacote utiliza esse serviço implementa o contrato [Vsilva472\PagTesouro\Contracts\Http::class](https://github.com/vsilva472/laravel-pagtesouro/blob/main/src/Contracts/Http.php).
+- `http_client` É o cliente Http que o pacote utiliza, esse serviço implementa o contrato [Vsilva472\PagTesouro\Contracts\Http::class](https://github.com/vsilva472/laravel-pagtesouro/blob/main/src/Contracts/Http.php).
 
 > Em todas as binds a implementação do serviço pode ser trocada desde que a interface seja mantida
 
