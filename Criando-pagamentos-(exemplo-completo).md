@@ -114,7 +114,7 @@ class PagamentoController extends Controller
         }
 
         /**
-         * Ocoreu algum erro
+         * Ocorreu algum erro
          * Se você desejar ser mais específico no tratamento de erros
          * o cliente http usa GuzzleHttp como base e este dispara
          * diversas exception para cada erro que ocorrer na request
