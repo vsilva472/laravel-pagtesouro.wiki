@@ -19,7 +19,7 @@ PAGTESOURO_URL_NOTIFICACAO=http://<dominio>/pagtesouro/webhook
 |.leg.br| (Instituições do Poder Legislativo)|
 |.mp.br| (Instituições do Ministério Público)|
 |.tc.br| (Tribunais de Contas)|
-|.mil.br| (Forças Armadas Brasileiras)|
+|.mil.br ou .eb.br| (Forças Armadas Brasileiras)|
 |.edu.br ou .br| (Instituições de Ensino Públicas Federais)|
 
 
