@@ -15,3 +15,6 @@ Este token é gerado pelo SISGRU de sua unidade.
 Clique na imagem abaixo para assistir o vídeo ilustrativo de como obter o token de acesso para API do PagTesouro
 
 [![Obter o token de acesso](https://img.youtube.com/vi/cpDMQsMiFTw/0.jpg)](https://www.youtube.com/watch?v=cpDMQsMiFTw)
+
+## Mais informações
+O Tesouro nacional lançou um playlist no youtube sobre PagTesouro e SisGRU. [Clique aqui](https://www.youtube.com/watch?v=paMdmPYvzQ0&list=PLJDqJWGmL7kYQ3G-KwRJpD7QHf5UTRPEk) para visitar
