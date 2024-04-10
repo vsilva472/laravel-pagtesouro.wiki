@@ -2,7 +2,8 @@ A primeira e talvez a única coisa que você precise configurar no pacote seja o
 
 - `'token' => env('PAGTESOURO_TOKEN'),`
 
-Este token é gerado pelo SISGRU de sua unidade.
+Este token é gerado pelo SISGRU de sua unidade.  
+Veja como obter o token de homoloção [aqui](https://pagtesouro.tesouro.gov.br/docs/orgao)
 
 > Existe diferenciação de ambiente, ou seja, você precisará de um token do ambiente de homoloção e outro para o ambiente de produção do SISGRU
 
